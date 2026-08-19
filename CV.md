@@ -74,10 +74,6 @@ Zhang, L.; [Mehr, S. H. M.]{.underline}
 
 > **Aerosol-generated hydrogel microdroplets as miniature self-assembled reactors:** Hydrogel matrices hold promise as a locus for inhomogeneous chemistry, especially in the micron range, where reactants and products can be transported via diffusion. In this work, we generated reactive microdroplets of sodium alginate which, upon contact with and cross-linking with a reagent-loaded solution of calcium ions, acted as hydrogel containers for subsequent *in situ* reactivity within them. *Featured on the front cover of December 2024 issue.*
 
-<!-- ### Programmable real-time execution of scientific experiments using a domain specific language for the Raspberry Pi Pico
-[Mehr, S. H. M.]{.underline}
-*Under review*, ([preprint](https://doi.org/10.36227/techrxiv.173896967.76043093/v1)) -->
-
 <!-- ### Constructing the Molecular Tree of Life using Assembly Theory and Mass Spectrometry
 Kahana, A.; MacLeod, A.; [Mehr, S. H. M.]{.underline}, Sharma, A. et al.
 *Under review* ([preprint](https://doi.org/10.48550/arXiv.2408.09305)) -->
@@ -193,7 +189,7 @@ Widening participation summer research placements for high school students.
 
 ### [Hack the ARC][Hack the ARC] & [ARC MakerSpace][ARC MakerSpace] <span>Public engagement | 2024</span>
 
-Used a £2,500 grant from UofG ARC to curate a series of pop-up hacker/maker stations. The versatility of these stations — covering drag-and-drop programming of embedded microcontroller board, prototyping tools and electronic circuits — combines with larger investment in ARC maker tools to enable a wide range of researcher-led outreach activities.
+Used a £2,500 grant from UofG ARC to curate a series of pop-up hacker/maker stations ([project report](https://doi.org/10.17605/OSF.IO/WSTZV)). The versatility of these stations — covering drag-and-drop programming of embedded microcontroller board, prototyping tools and electronic circuits — combines with larger investment in ARC maker tools to enable a wide range of researcher-led outreach activities.
 
 ### [Sound Chemistry] <span>Workshop organisation | 2024</span>{#sound-chemistry}
 
