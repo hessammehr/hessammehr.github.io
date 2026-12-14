@@ -49,12 +49,17 @@ Focus areas: Digital signal processing, photonic crystals.
 
 ## Research highlights
 
-Highlights among **33** peer-reviewed primary research papers (h-index: **16**; **1000+** citations; [full list](#full-publication-list)):
+Full list available [here](#full-publication-list):
+
+### Accelerated investigation of complex reaction cascades via digital aerosol chemistry coupled to online mass spectrometry
+Li, Z.; [Mehr, S. H. M.]{.underline}, *Nature Communications*, **2026** ([10.1038/s41467-026-80262-9](https://doi.org/10.1038/s41467-026-80262-9))
+
+> **Making chemistry instantly observable:** The need for workup, isolation and length sample preparation steps in current laboratory practice constrains the types of chemical systems that can be observed in their native state. Time-consuming chromatographic separation and instrument compatibility add further distance between chemists and the processes they are interested in studying. We demonstrate a system in which reactants can be combined in the aerosol phase based on a programmable sequence. The same programme also determines when the resulting mist of microdroplets is transfered to a mass spectrometer for an ultra-tight (sub-second) reaction–observation loop.
 
 ### Programmable aerosol chemistry coupled to chemical imaging establishes a new arena for automated chemical synthesis and discovery
 Wosik, J.; Zhu, C.; Li, Z.; [Mehr, S. H. M.]{.underline}, *Digital Discovery*, **2025** ([10.1039/D5DD00100E](https://doi.org/10.1039/D5DD00100E))
 
-> **Building blocks for synthetic chemistry in aerosols:** This paper lays the conceptual foundations for, and provides a practical laboratory implementation of, general-purpose chemical synthesis in aerosols. Synthesis in microdroplets has historically been difficult to reconcile with traditional laboratory workflows, hence hardly explored in synthetic chemistry. Tackling these issues using new hardware and analytics, it provides access to vast reactivity information and chemical phenomena at different lengths scales, as well as an arena for the development of new green synthesis methodology.
+> **Building blocks for synthetic chemistry in aerosols:** This paper lays the conceptual foundations for, and provides a practical laboratory implementation of, general-purpose chemical synthesis in aerosols. Reactivity in microdroplets has historically been difficult to reconcile with traditional laboratory workflows, hence hardly explored in synthetic chemistry. Tackling these issues using new hardware and analytics, it provides access to vast reactivity information and chemical phenomena at different lengths scales, as well as an arena for the development of new green synthesis methodology.
 
 ### Digital discovery and the new experimental frontier
 [Mehr, S. H. M.]{.underline} 
@@ -123,10 +128,16 @@ Rohrbach, S.; Šiaučiulis, M.; Chisholm, G.; Pirvan, P.-A.; Saleeb, M.; [Mehr, 
 > ![Heteroradialene](images/Heteroradialene%20combined.svg)\
 
 ## Books
-### Building a digital chemistry lab <span>Royal Society of Chemistry Books </span>
-[Mehr, S. H. M.]{.underline} RSC Foundations Series, publication expected in 2026.
+### Building a Digital Chemistry Lab <span>Royal Society of Chemistry Books </span>
+[Mehr, S. H. M.]{.underline} RSC Foundations Series, **2026** ([10.1039/9781837072125](https://doi.org/10.1039/9781837072125))
 
 ## Selected talks and seminars
+### Invited speaker
+[RSC FIRST 2026: AI in Chemistry](https://rscfirst.org.cn), Xiamen, China, 2026
+
+### Keynote speaker
+Centre for Robotics Launch event, King's College London, 2026
+
 ### Invited speaker
 [Interdisciplinary Micro Nano and Molecular Systems Symposium](https://pfringberg.wordpress.com/), Schloss Ringberg, 2025
 
@@ -222,17 +233,21 @@ Chemical Studies is a University of Glasgow Chemistry stream aimed at distilling
 
 ## Full publication list {#full-publication-list}
 
+1. [Accelerated investigation of complex reaction cascades via digital aerosol chemistry coupled to online mass spectrometry](https://doi.org/10.1038/s41467-026-80262-9)  
+Li, Z.; [Mehr, S.H.M.]{.underline}  
+*Nature Communications*, **2026**
+
 1. [Generation of carbon particles from sucrose in a programmable aerosol reactor](https://doi.org/10.26434/chemrxiv.15003608/v1)  
 Ge, Y.; Li, Z.; [Mehr, S.H.M.]{.underline}  
 *ChemRxiv*, **2026**
 
-2. [Modulation of reactivity in microdroplets via solvent vapour pressure](https://doi.org/10.26434/chemrxiv-2025-zvj8z)  
+1. [Modulation of reactivity in microdroplets via solvent vapour pressure](https://doi.org/10.26434/chemrxiv-2025-zvj8z)  
 Li, Z.; Jarzabek, B.; [Mehr, S.H.M.]{.underline}  
 *ChemRxiv*, **2025**
 
 1. [TideScript: A Domain Specific Language for Peptide Chemistry](https://doi.org/10.1145/3759429.3762627)  
 Morris, N.; Archibald, B.; [Mehr, S.H.M.]{.underline}  
-ACM SIGPLAN 2025 Onward!, **2025**
+*ACM SIGPLAN 2025 Onward!*, **2025**
 
 1. [Generation of microstructured composite materials via aerosol conglomeration of polymer particles](https://doi.org/10.26434/chemrxiv-2025-hzsnv)  
 Zhang, L.; [Mehr, S.H.M.]{.underline}  
@@ -240,10 +255,6 @@ Zhang, L.; [Mehr, S.H.M.]{.underline}
 
 1. [Rapid aerosol-phase synthesis of covalent organic framework coatings](https://doi.org/10.26434/chemrxiv-2025-tvnxb)  
 Zhang, L.; Chen, J.; [Mehr, S.H.M.]{.underline}  
-Under review, **2025**
-
-1. [Accelerated investigation of complex reaction cascades via digital aerosol chemistry coupled to online mass spectrometry](https://doi.org/10.26434/chemrxiv-2025-g4hcg)  
-Li, Z.; [Mehr, S.H.M.]{.underline}  
 Under review, **2025**
 
 1.  [Programmable aerosol chemistry coupled to chemical imaging establishes a new arena for automated chemical synthesis and discovery](https://doi.org/10.1039/D5DD00100E)  
